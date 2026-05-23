@@ -1,0 +1,105 @@
+.img{
+    background-image: url(junior.jpg);
+    display:flex;
+    width: 160px;
+    height: 160px;
+    margin: 0px 0px 10px;
+    padding: 12px 12px;
+    border-radius: 50% 50%;
+    background-size: cover;
+    margin-left: 4%;
+    margin-top: -1%;
+    }
+    a{
+        list-style: none;
+    }
+    li{
+        margin-bottom: 16px;
+        font-size: 20px;
+        list-style: none;
+        align-items: center;
+        display: flex;
+    }
+    li>a{
+        margin-bottom: 10px;
+        color: black;
+        
+    }
+    .ul{
+      
+        display: flex;
+        flex-direction: column;
+        margin-left: 4%;
+        list-style:none
+        
+    
+    }
+    .paper{
+        display: flex;
+        height: 20px;
+        margin-left: 13%;
+        margin-top: -1%;
+        
+    }
+    
+    .foto{
+        display: flex;
+        margin-left:21%;
+        margin-top: -50%;
+        width: 551px;
+        height: 1040px;
+
+       
+    }
+h3{
+    font-size: 40px;
+    margin-left: 4%;
+    margin-bottom: 4%;
+
+}
+h4{
+    margin-left: 5%;
+font-size: 22px;
+margin-bottom: 10%;
+
+}
+.emai{
+    background-image: url(paper.jpg);
+    margin-left: 5%;
+    margin-bottom: -1%;
+
+}
+
+.letraG{
+    display: flex;
+    margin-left: 20%;
+ margin-bottom: 70%;
+ margin-top: -10%;
+ align-items: center;
+ 
+}
+
+
+.textP{
+display: flex;
+    margin-left: 20%;
+ margin-bottom: 70%;
+ margin-top: -10%;
+ align-items: center;
+ 
+ 
+}
+.signature{
+display: flex;
+margin-left: 70%;
+margin-top: -12%;
+}
+
+.icons{
+width: px;
+height: 30px;
+
+}
+
+
+
